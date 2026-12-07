@@ -16,5 +16,7 @@ version = "1.0.0"
 gleam_stdlib = ">= 1.0.0 and < 2.0.0"
 simplifile = ">= 2.7.0 and < 3.0.0"
 gtempo = ">= 7.4.0 and < 8.0.0"
+gleam_regexp = ">= 1.1.1 and < 2.0.0"
+vahvel = ">= 0.5.0 and < 1.0.0"
 
 [dev_dependencies]
