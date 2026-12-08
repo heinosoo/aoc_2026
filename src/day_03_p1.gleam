@@ -11,6 +11,7 @@ pub fn main() {
     TestCase("input/day_03/test_2", "2"),
     TestCase("input/day_03/test_3", "5"),
     TestCase("input/day_03/test_4", "30"),
+    // This is apparently not stable..
     TestCase("input/day_03/input", "298"),
   ]
   |> check(solution)

@@ -7,7 +7,7 @@ import util/testing.{TestCase}
 pub fn main() {
   [
     TestCase("input/day_05/test_1", "4268"),
-    TestCase("input/day_05/input", ""),
+    TestCase("input/day_05/input", "21665"),
   ]
   |> testing.check(solution)
 }
